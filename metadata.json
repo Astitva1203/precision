@@ -1,0 +1,5 @@
+{
+  "name": "Precision Compass & Level",
+  "description": "A highly accurate, offline-first compass and spirit level application with sensor fusion and smooth animations.",
+  "requestFramePermissions": []
+}
